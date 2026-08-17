@@ -1,0 +1,20 @@
+/* Control Room Ledger refinement: a visible decision spine, ledger rules, and finance-grade type. */
+.ledger-rail {
+  background-image: linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(155deg, #0C3D2E 0%, #135B44 58%, #174D3C 100%);
+  box-shadow: inset -12px 0 26px rgba(0,0,0,.12);
+}
+.brand { padding-bottom: 17px; border-bottom: 1px solid rgba(255,255,255,.16); }
+.brand img { filter: brightness(0) invert(1); }
+.brand span { color: rgba(255,255,255,.62); }
+.scenario-list button:hover { background: rgba(255,255,255,.1); }
+.scenario-list button.scenario-active { background: #0B382A; border-color: rgba(255,255,255,.28); box-shadow: inset 3px 0 0 #D3A561, 0 8px 26px rgba(0,0,0,.22); }
+.scenario-list button span { color: rgba(255,255,255,.64); }
+.metric-card, .panel { border-color: #D3CEC1; border-radius: 4px; box-shadow: none; }
+.metric-card p, .panel > p, .reading > p, .tornado > p, .queue header p, .panel-heading p, .section-header p { font-family: "IBM Plex Mono", monospace; font-weight: 600; letter-spacing: .1em; }
+.panel-heading { padding-bottom: 12px; border-bottom: 1px solid #E4DED2; }
+.panel-heading > small { font-family: "IBM Plex Mono", monospace; font-size: 11px; }
+.recharts-cartesian-axis-tick-value, .recharts-label, .recharts-legend-item-text { font-family: "IBM Plex Mono", monospace !important; }
+.decision-strip { border-left-width: 6px; }
+@media (prefers-reduced-motion: no-preference) {
+  .metric-card:hover, .panel:hover { box-shadow: 0 8px 16px rgba(27,43,33,.06); }
+}

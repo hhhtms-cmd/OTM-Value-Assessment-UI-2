@@ -1,0 +1,15 @@
+/* Control Room Ledger: compact persistent language control. */
+.language-picker select {
+  height: 34px;
+  border: 1px solid #D9D5C8;
+  border-radius: 3px;
+  background: #FFFDF8;
+  padding: 0 26px 0 10px;
+  color: #314238;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  font-weight: 600;
+  outline: none;
+}
+.language-picker select:focus { border-color: #135B44; box-shadow: 0 0 0 2px rgba(19,91,68,.14); }
+@media (max-width: 640px) { .language-picker select { width: 88px; padding-left: 7px; font-size: 10px; } }
